@@ -101,7 +101,7 @@
             <span class="eyebrow">Trace Zero</span>
             <h1>Privacy Policy</h1>
             <p>How Trace Zero handles your information. In short: your media is processed on your device and never uploaded.</p>
-            <div class="meta"><span>Last updated: November 17, 2026</span><span>On-device processing</span><span>No account</span><span>No ads or tracking</span></div>
+            <div class="meta"><span>Last updated: December 1, 2026</span><span>On-device processing</span><span>No account</span><span>No ads or tracking</span></div>
         </div>
     </div>
 
@@ -263,13 +263,41 @@
                     Depending on the feature, this may include detection of faces,
                     license plates, documents, or other supported visual regions.
                 </p>
+                <h3 id="face-data">Face Data</h3>
                 <p>
-                    Face detection finds where faces appear; it does not identify who
-                    anyone is. To group appearances of the same face within a video,
-                    Trace Zero may compare faces with each other on your device while
-                    the video is being processed. This analysis is discarded when
-                    processing ends. Trace Zero does not create, store, or send facial
-                    templates or other biometric identifiers.
+                    <strong>What face data is processed.</strong> When you choose to blur
+                    faces, Trace Zero uses Apple's Vision framework on your device to find
+                    where faces appear in the photo or video you selected (the position and
+                    outline of each face). Face detection finds where faces appear; it does
+                    not identify who anyone is.
+                </p>
+                <p>
+                    <strong>Face matching within a video.</strong> To recognise when the
+                    same person reappears in a video, so the blur stays on them, Trace Zero
+                    may compute temporary numerical face descriptors (face embeddings) on
+                    your device using a model built into the app. These descriptors are only
+                    compared with other faces in the same video. They are never compared
+                    against any database and are not used to identify who a person is.
+                </p>
+                <p>
+                    <strong>How face data is used.</strong> Face data is used only to place
+                    and track the blur in the media you selected. It is not used for
+                    authentication, identification, advertising, analytics, profiling, or
+                    training machine-learning models.
+                </p>
+                <p>
+                    <strong>Storage and sharing.</strong> Face positions and face
+                    descriptors are kept only in your device's memory while the media is
+                    being processed. They are never written to storage, never uploaded to a
+                    server or iCloud, and never shared with Trace Zero, Apple, or any other
+                    third party. Trace Zero does not collect face data.
+                </p>
+                <p>
+                    <strong>Retention and deletion.</strong> Face descriptors are discarded
+                    as soon as the video scan finishes. Face positions are discarded when
+                    you leave the editor. Trace Zero does not create a stored facial
+                    template or keep any biometric identifier. The only result kept is the
+                    blurred photo or video, and only if you choose to save or share it.
                 </p>
                 <p>
                     Detection systems are not guaranteed to identify every object,
